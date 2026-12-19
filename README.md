@@ -3,7 +3,7 @@
 # GreenHubLicence
 获取 GreenHub 许可证。
 
-## 获取到的 GreenHub 许可证 （2026-12-19 13:50 更新）（时间标准：UTC+0）
+## 获取到的 GreenHub 许可证 （2026-12-19 18:04 更新）（时间标准：UTC+0）
 ```
 No license code
 No license code
